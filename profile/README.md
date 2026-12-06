@@ -2,9 +2,7 @@
 
 To Be Announced.
 
-| Repository | What it is |
-| --- | --- |
-| [lldp-exporter](https://github.com/sessrumnir/lldp-exporter) | Prometheus exporter for LLDP neighbours |
+[Repositories](https://github.com/orgs/sessrumnir/repositories)
 
 Contributions follow
 [CONTRIBUTING.md](https://github.com/sessrumnir/.github/blob/main/CONTRIBUTING.md).
