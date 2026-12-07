@@ -63,6 +63,9 @@ Reviews hold every pull request to an Ansible collection or role to these.
    and RFC 2544 IPv4 and RFC 3849 IPv6 addresses, no real names, hosts or
    handles.
 9. Reformatting goes in its own pull request, never mixed into a change.
+10. A host sysctl has one writer: the sysctl profile that `sessrumnir.system`
+    writes (`hardening` or `sysctl`). A service role never sets a sysctl; it
+    names the keys it needs in its README.
 
 ## Naming network objects
 
